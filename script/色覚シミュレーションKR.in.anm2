@@ -1,4 +1,4 @@
---information:${INFO} ${VERSION} by ${AUTHOR}
+--information:${INFO} v${PACKAGE_VERSION} by ${AUTHOR}
 --label:色調整
 --filter
 

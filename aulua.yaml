@@ -1,6 +1,7 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/karoterra/aviutl2-aulua/refs/heads/main/schema/aulua.schema.json
+
 project:
   variables:
-    VERSION: v1.0.0
     AUTHOR: karoterra
 
 build:
@@ -8,6 +9,34 @@ build:
 
 install:
   out_dir: C:\ProgramData\aviutl2\Script\karoterra\
+
+package:
+  id: Karoterra.ColorVisionSimulation
+  name: 色覚シミュレーションKR
+  information: 色覚シミュレーションKR for AviUtl2 v{version} by {AUTHOR}
+  version: 1.0.0
+  uninstall_sub_folder_file: false
+  file_name: "{id}-v{version}.au2pkg.zip"
+  script_sub_dir: "{id}"
+  message:
+    text: |
+      # 色覚シミュレーションKR
+
+      自分と違う色覚を持つ人はどのように色が見えているのかシミュレーションするスクリプト
+
+      以下のフィルタが追加されます。
+      - 色調整\色覚シミュレーションKR
+
+      公開ページ
+      https://github.com/karoterra/aviutl2-ColorVisionSimulation
+
+      紹介動画
+      https://www.nicovideo.jp/watch/sm44847041
+  assets:
+    - dest: Script/{id}/README.md
+      src: README.md
+    - dest: Script/{id}/LICENSE
+      src: LICENSE
 
 scripts:
   - name: 色覚シミュレーションKR.anm2
