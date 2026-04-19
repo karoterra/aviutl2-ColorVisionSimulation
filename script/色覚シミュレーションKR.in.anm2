@@ -1,5 +1,7 @@
 --information:${INFO} ${VERSION} by ${AUTHOR}
 --label:色調整
+--filter
+
 ---$track:Severity
 ---min=0
 ---max=100
